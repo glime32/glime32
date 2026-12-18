@@ -1,8 +1,8 @@
 <p align="center"><img src="docs/banner-glime32.png" alt="glime32" width="100%"></p>
 
-Salut 👋 Je suis étudiant en L1 double licence maths-info à l'Université de Montpellier. J'aime bien bricoler mon Linux (CachyOS + KDE Plasma sur un Lenovo Yoga 7 2-in-1) jusqu'à ce qu'il fasse exactement ce que je veux, et tout passer en noir OLED + violet.
+Salut 👋 Double licence maths-info, développeur. J'aime bien bricoler mon Linux (CachyOS + KDE Plasma sur un Lenovo Yoga 7 2-in-1) jusqu'à ce qu'il fasse exactement ce que je veux, et tout passer en noir OLED + violet.
 
-*Hi! First-year maths & computer science student in Montpellier, France. I tinker with Linux and KDE Plasma, and theme everything OLED black + purple.*
+*Hi! Maths & computer science double degree, developer. I tinker with Linux and KDE Plasma, and theme everything OLED black + purple.*
 
 ## 🖼️ En images
 
@@ -72,13 +72,13 @@ Des classiques de l'informatique écrits de zéro, en C, Rust, Python et SQL.
 | [**helium-theme-oled-violet**](https://github.com/glime32/helium-theme-oled-violet) | Helium tout noir OLED + violet, pages internes comprises, mis à jour tout seul |
 | [**stylus-magique**](https://github.com/glime32/stylus-magique) | Le style de ma page Nouvel onglet sur 278 domaines : noir OLED, violet et bleu, titres Gloock |
 | [**soundcloud-mobile**](https://github.com/glime32/soundcloud-mobile) | SoundCloud façon Spotify sur téléphone, sans pub ni appli |
-| [**pdf-moodle-restore**](https://github.com/glime32/pdf-moodle-restore) | Rouvre les PDF Moodle après un redémarrage du navigateur : reconnexion CAS automatique (ENT Montpellier) |
+| [**pdf-moodle-restore**](https://github.com/glime32/pdf-moodle-restore) | Rouvre les PDF Moodle après un redémarrage du navigateur : reconnexion CAS automatique |
 
 ## 🎓 Études
 
 | Projet | |
 |---|---|
-| [**revisions-s1**](https://github.com/glime32/revisions-s1) | Mon site de révisions du S1 : leçons pas à pas, cartes, programme du jour ([ouvrir](https://glime32.github.io/revisions-s1/)) |
+| [**revisions-s1**](https://github.com/glime32/revisions-s1) | Mon site de révisions : leçons pas à pas, cartes, programme du jour ([ouvrir](https://glime32.github.io/revisions-s1/)) |
 | [**nouvel-onglet-cours**](https://github.com/glime32/nouvel-onglet-cours) | Nouvel onglet avec mes raccourcis, mes cours Moodle en cartes et un mode révision (séances 25/5, sites en pause) |
 
 ## 🎮 Jeux
