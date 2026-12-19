@@ -8,45 +8,51 @@ I take commissions for Paper plugins: [portfolio](https://glime32.github.io/port
 
 <br>
 
-<a href="https://github.com/glime32/astrolabe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/astrolabe-dark.gif"><img src="assets/astrolabe-light.gif" alt="The Astrolabe dial turning in game" width="100%"></picture></a>
+**[Astrolabe](https://github.com/glime32/astrolabe)** &nbsp;<sub>Java · Paper plugin</sub>
 
-**[Astrolabe](https://github.com/glime32/astrolabe)** &nbsp;<sub>Java · Paper plugin</sub>  
+<a href="https://github.com/glime32/astrolabe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/astrolabe-dark.gif"><img src="assets/astrolabe-light.gif" alt="The Astrolabe /warp menu turning in game: info panel, dial, list of worlds" width="100%"></picture></a>
+
 A /warp menu for Minecraft servers, drawn as a dial that turns. It is a plain chest screen: the title is a row of custom glyphs placed to the pixel, and the server builds its own resource pack, so players install nothing.
 
 <br>
 
-<a href="https://github.com/glime32/bot-coc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bot-coc-dark.png"><img src="assets/bot-coc-light.png" alt="The 74 digit images the bot cut out to read loot" width="100%"></picture></a>
+**[bot-coc](https://github.com/glime32/bot-coc)** &nbsp;<sub>Python · OpenCV · Android</sub>
 
-**[bot-coc](https://github.com/glime32/bot-coc)** &nbsp;<sub>Python · OpenCV · Android</sub>  
-Plays Clash of Clans attacks on a real phone without a single hard-coded coordinate. It matches buttons on a live scrcpy stream, reads loot with the 74 digit images above, and redraws a button's template by itself after a game update. A Java port runs on the phone alone.
+<a href="https://github.com/glime32/bot-coc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bot-coc-dark.png"><img src="assets/bot-coc-light.png" alt="One frame of an attack as the bot marks it up: map edge, deploy line, spell spots, card bar" width="100%"></picture></a>
+
+Plays Clash of Clans attacks on a real phone without a single hard-coded coordinate. It matches buttons on a live scrcpy stream, reads loot with digit images it cut out itself, and redraws a button's template by itself after a game update. Above, one attack frame as the bot marks it: the map edge it found, the dotted line where troops go, the spell spots and the card bar. A Java port runs on the phone alone.
 
 <br>
 
+**[cdcl-sat](https://github.com/glime32/cdcl-sat)** &nbsp;<sub>Rust · no dependencies</sub>
+
 <a href="https://github.com/glime32/cdcl-sat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cdcl-sat-dark.svg"><img src="assets/cdcl-sat-light.svg" alt="Share of satisfiable random 3-SAT formulas and median conflicts, by clauses per variable" width="100%"></picture></a>
 
-**[cdcl-sat](https://github.com/glime32/cdcl-sat)** &nbsp;<sub>Rust · no dependencies</sub>  
 A SAT solver with clause learning: watched literals, 1-UIP, VSIDS, LBD, Luby restarts. Above is its own run on random 3-SAT with 150 variables. Satisfiable formulas (the line) vanish near 4.26 clauses per variable, right where the solver needs the most conflicts (the dots).
 
 <br>
 
+**[bytebeat-jit](https://github.com/glime32/bytebeat-jit)** &nbsp;<sub>C · x86-64</sub>
+
 <a href="https://github.com/glime32/bytebeat-jit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bytebeat-jit-dark.png"><img src="assets/bytebeat-jit-light.png" alt="Eight seconds of a bytebeat formula, one dot per sample" width="100%"></picture></a>
 
-**[bytebeat-jit](https://github.com/glime32/bytebeat-jit)** &nbsp;<sub>C · x86-64</sub>  
 Music from one line of arithmetic, compiled to x86-64 machine code at run time: 490 million samples per second, against 19 million for a tree walk. Above, eight seconds of `t*5&(t>>7)|t*3&(t*4>>10)`, one dot per sample.
 
 <br>
 
+**[degonfle](https://github.com/glime32/degonfle)** &nbsp;<sub>Rust · no dependencies</sub>
+
 <a href="https://github.com/glime32/degonfle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/degonfle-dark.svg"><img src="assets/degonfle-light.svg" alt="Output sizes of gzip and degonfle at levels 1, 6 and 9" width="100%"></picture></a>
 
-**[degonfle](https://github.com/glime32/degonfle)** &nbsp;<sub>Rust · no dependencies</sub>  
-gzip rewritten from RFC 1951 and 1952: LZ77 on hash chains, Huffman lengths by package-merge. gzip reads its files and it reads gzip's. On 7.7 MB of text it comes out smaller at every level (dotted: gzip, solid: degonfle).
+gzip rewritten from RFC 1951 and 1952: LZ77 on hash chains, Huffman lengths by package-merge. gzip reads its files and it reads gzip's. On 7.7 MB of text it comes out smaller at every level.
 
 <br>
 
-<a href="https://github.com/glime32/battrack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/battrack-dark.png"><img src="assets/battrack-light.png" alt="Processes ranked by CPU time on battery, log scale" width="100%"></picture></a>
+**[battrack](https://github.com/glime32/battrack)** &nbsp;<sub>Rust · Linux</sub>
 
-**[battrack](https://github.com/glime32/battrack)** &nbsp;<sub>Rust · Linux</sub>  
-Shows what drains a Linux laptop, per app and per browser tab, without root. The daemon wakes once a minute and spends about 4 ms of CPU each time. Above: the 746 processes that used CPU on battery on my laptop, largest first.
+<a href="https://github.com/glime32/battrack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/battrack-dark.svg"><img src="assets/battrack-light.svg" alt="Processes ranked by CPU time on battery, log scale" width="100%"></picture></a>
+
+Shows what drains a Linux laptop, per app and per browser tab, without root. The daemon wakes once a minute and spends about 4 ms of CPU each time. Above: every process that used CPU on battery on my laptop, largest first.
 
 <br>
 

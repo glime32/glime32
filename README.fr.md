@@ -8,45 +8,51 @@ Je fais des plugins Paper sur commande : [portfolio](https://glime32.github.io/p
 
 <br>
 
-<a href="https://github.com/glime32/astrolabe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/astrolabe-dark.gif"><img src="assets/astrolabe-light.gif" alt="Le cadran d'Astrolabe qui tourne en jeu" width="100%"></picture></a>
+**[Astrolabe](https://github.com/glime32/astrolabe)** &nbsp;<sub>Java · plugin Paper</sub>
 
-**[Astrolabe](https://github.com/glime32/astrolabe)** &nbsp;<sub>Java · plugin Paper</sub>  
+<a href="https://github.com/glime32/astrolabe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/astrolabe-dark.gif"><img src="assets/astrolabe-light.gif" alt="Le menu /warp d'Astrolabe qui tourne en jeu : panneau d'infos, cadran, liste des mondes" width="100%"></picture></a>
+
 Un menu /warp pour serveurs Minecraft, dessiné comme un cadran qui tourne. C'est un simple coffre : son titre est une rangée de caractères sur mesure placés au pixel près, et le serveur fabrique lui-même son pack de textures, donc les joueurs n'installent rien.
 
 <br>
 
-<a href="https://github.com/glime32/bot-coc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bot-coc-dark.png"><img src="assets/bot-coc-light.png" alt="Les 74 images de chiffres découpées par le bot pour lire le butin" width="100%"></picture></a>
+**[bot-coc](https://github.com/glime32/bot-coc)** &nbsp;<sub>Python · OpenCV · Android</sub>
 
-**[bot-coc](https://github.com/glime32/bot-coc)** &nbsp;<sub>Python · OpenCV · Android</sub>  
-Joue des attaques de Clash of Clans sur un vrai téléphone, sans aucune coordonnée écrite en dur. Il reconnaît les boutons dans le flux vidéo de scrcpy, lit le butin avec les 74 chiffres ci-dessus, et refait seul l'image d'un bouton quand une mise à jour du jeu le change. Une version en Java tourne sur le téléphone tout seul.
+<a href="https://github.com/glime32/bot-coc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bot-coc-dark.png"><img src="assets/bot-coc-light.png" alt="Une image d'attaque annotée par le bot : bord de la carte, ligne de pose, places des sorts, barre des cartes" width="100%"></picture></a>
+
+Joue des attaques de Clash of Clans sur un vrai téléphone, sans aucune coordonnée écrite en dur. Il reconnaît les boutons dans le flux vidéo de scrcpy, lit le butin avec des images de chiffres qu'il a découpées lui-même, et refait seul l'image d'un bouton quand une mise à jour du jeu le change. Ci-dessus, une image d'attaque telle que le bot l'annote : le bord de la carte qu'il a trouvé, la ligne en pointillé où vont les troupes, les places des sorts et la barre des cartes. Une version en Java tourne sur le téléphone tout seul.
 
 <br>
 
+**[cdcl-sat](https://github.com/glime32/cdcl-sat)** &nbsp;<sub>Rust · sans dépendance</sub>
+
 <a href="https://github.com/glime32/cdcl-sat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cdcl-sat-dark.svg"><img src="assets/cdcl-sat-light.svg" alt="Part de formules 3-SAT satisfiables et conflits médians, selon le nombre de clauses par variable" width="100%"></picture></a>
 
-**[cdcl-sat](https://github.com/glime32/cdcl-sat)** &nbsp;<sub>Rust · sans dépendance</sub>  
 Un solveur SAT à apprentissage de clauses : littéraux surveillés, 1-UIP, VSIDS, LBD, redémarrages de Luby. Ci-dessus, sa propre sortie sur du 3-SAT aléatoire à 150 variables : les formules satisfiables (le trait) disparaissent vers 4,26 clauses par variable, là où il lui faut le plus de conflits (les points).
 
 <br>
 
+**[bytebeat-jit](https://github.com/glime32/bytebeat-jit)** &nbsp;<sub>C · x86-64</sub>
+
 <a href="https://github.com/glime32/bytebeat-jit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bytebeat-jit-dark.png"><img src="assets/bytebeat-jit-light.png" alt="Huit secondes d'une formule bytebeat, un point par échantillon" width="100%"></picture></a>
 
-**[bytebeat-jit](https://github.com/glime32/bytebeat-jit)** &nbsp;<sub>C · x86-64</sub>  
 De la musique avec une seule ligne de calcul, compilée en code machine x86-64 pendant l'exécution : 490 millions d'échantillons par seconde, contre 19 millions en parcourant l'arbre. Ci-dessus, huit secondes de `t*5&(t>>7)|t*3&(t*4>>10)`, un point par échantillon.
 
 <br>
 
+**[degonfle](https://github.com/glime32/degonfle)** &nbsp;<sub>Rust · sans dépendance</sub>
+
 <a href="https://github.com/glime32/degonfle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/degonfle-dark.svg"><img src="assets/degonfle-light.svg" alt="Tailles de sortie de gzip et degonfle aux niveaux 1, 6 et 9" width="100%"></picture></a>
 
-**[degonfle](https://github.com/glime32/degonfle)** &nbsp;<sub>Rust · sans dépendance</sub>  
-gzip réécrit d'après les RFC 1951 et 1952 : LZ77 sur chaînes de hachage, longueurs de Huffman par package-merge. gzip lit ses fichiers et il lit ceux de gzip. Sur 7,7 Mo de texte, il fait plus petit à chaque niveau (en pointillé : gzip, en plein : degonfle).
+gzip réécrit d'après les RFC 1951 et 1952 : LZ77 sur chaînes de hachage, longueurs de Huffman par package-merge. gzip lit ses fichiers et il lit ceux de gzip. Sur 7,7 Mo de texte, il fait plus petit à chaque niveau.
 
 <br>
 
-<a href="https://github.com/glime32/battrack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/battrack-dark.png"><img src="assets/battrack-light.png" alt="Processus classés par temps CPU sur batterie, échelle logarithmique" width="100%"></picture></a>
+**[battrack](https://github.com/glime32/battrack)** &nbsp;<sub>Rust · Linux</sub>
 
-**[battrack](https://github.com/glime32/battrack)** &nbsp;<sub>Rust · Linux</sub>  
-Montre ce qui vide la batterie d'un portable Linux, appli par appli et onglet par onglet, sans root. Le démon se réveille une fois par minute et prend environ 4 ms de processeur à chaque fois. Ci-dessus : les 746 processus qui ont tourné sur batterie sur mon portable, du plus gourmand au moins gourmand.
+<a href="https://github.com/glime32/battrack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/battrack-dark.svg"><img src="assets/battrack-light.svg" alt="Processus classés par temps CPU sur batterie, échelle logarithmique" width="100%"></picture></a>
+
+Montre ce qui vide la batterie d'un portable Linux, appli par appli et onglet par onglet, sans root. Le démon se réveille une fois par minute et prend environ 4 ms de processeur à chaque fois. Ci-dessus : chaque processus qui a tourné sur batterie sur mon portable, du plus gourmand au moins gourmand.
 
 <br>
 
