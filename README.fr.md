@@ -1,0 +1,63 @@
+<p align="right"><sub><a href="README.md">English</a></sub></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="glime32" width="100%"></picture>
+
+J'écris des plugins Minecraft, des outils Linux, et des versions faites de zéro des programmes que je veux comprendre : gzip, un solveur SAT, un compilateur. Surtout en Rust, C, Java et Python.
+
+Je fais des plugins Paper sur commande : [portfolio](https://glime32.github.io/portfolio/).
+
+<br>
+
+<a href="https://github.com/glime32/astrolabe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/astrolabe-dark.gif"><img src="assets/astrolabe-light.gif" alt="Le cadran d'Astrolabe qui tourne en jeu" width="100%"></picture></a>
+
+**[Astrolabe](https://github.com/glime32/astrolabe)** &nbsp;<sub>Java · plugin Paper</sub>  
+Un menu /warp pour serveurs Minecraft, dessiné comme un cadran qui tourne. C'est un simple coffre : son titre est une rangée de caractères sur mesure placés au pixel près, et le serveur fabrique lui-même son pack de textures, donc les joueurs n'installent rien.
+
+<br>
+
+<a href="https://github.com/glime32/bot-coc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bot-coc-dark.png"><img src="assets/bot-coc-light.png" alt="Les 74 images de chiffres découpées par le bot pour lire le butin" width="100%"></picture></a>
+
+**[bot-coc](https://github.com/glime32/bot-coc)** &nbsp;<sub>Python · OpenCV · Android</sub>  
+Joue des attaques de Clash of Clans sur un vrai téléphone, sans aucune coordonnée écrite en dur. Il reconnaît les boutons dans le flux vidéo de scrcpy, lit le butin avec les 74 chiffres ci-dessus, et refait seul l'image d'un bouton quand une mise à jour du jeu le change. Une version en Java tourne sur le téléphone tout seul.
+
+<br>
+
+<a href="https://github.com/glime32/cdcl-sat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cdcl-sat-dark.svg"><img src="assets/cdcl-sat-light.svg" alt="Part de formules 3-SAT satisfiables et conflits médians, selon le nombre de clauses par variable" width="100%"></picture></a>
+
+**[cdcl-sat](https://github.com/glime32/cdcl-sat)** &nbsp;<sub>Rust · sans dépendance</sub>  
+Un solveur SAT à apprentissage de clauses : littéraux surveillés, 1-UIP, VSIDS, LBD, redémarrages de Luby. Ci-dessus, sa propre sortie sur du 3-SAT aléatoire à 150 variables : les formules satisfiables (le trait) disparaissent vers 4,26 clauses par variable, là où il lui faut le plus de conflits (les points).
+
+<br>
+
+<a href="https://github.com/glime32/bytebeat-jit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bytebeat-jit-dark.png"><img src="assets/bytebeat-jit-light.png" alt="Huit secondes d'une formule bytebeat, un point par échantillon" width="100%"></picture></a>
+
+**[bytebeat-jit](https://github.com/glime32/bytebeat-jit)** &nbsp;<sub>C · x86-64</sub>  
+De la musique avec une seule ligne de calcul, compilée en code machine x86-64 pendant l'exécution : 490 millions d'échantillons par seconde, contre 19 millions en parcourant l'arbre. Ci-dessus, huit secondes de `t*5&(t>>7)|t*3&(t*4>>10)`, un point par échantillon.
+
+<br>
+
+<a href="https://github.com/glime32/degonfle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/degonfle-dark.svg"><img src="assets/degonfle-light.svg" alt="Tailles de sortie de gzip et degonfle aux niveaux 1, 6 et 9" width="100%"></picture></a>
+
+**[degonfle](https://github.com/glime32/degonfle)** &nbsp;<sub>Rust · sans dépendance</sub>  
+gzip réécrit d'après les RFC 1951 et 1952 : LZ77 sur chaînes de hachage, longueurs de Huffman par package-merge. gzip lit ses fichiers et il lit ceux de gzip. Sur 7,7 Mo de texte, il fait plus petit à chaque niveau (en pointillé : gzip, en plein : degonfle).
+
+<br>
+
+<a href="https://github.com/glime32/battrack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/battrack-dark.png"><img src="assets/battrack-light.png" alt="Processus classés par temps CPU sur batterie, échelle logarithmique" width="100%"></picture></a>
+
+**[battrack](https://github.com/glime32/battrack)** &nbsp;<sub>Rust · Linux</sub>  
+Montre ce qui vide la batterie d'un portable Linux, appli par appli et onglet par onglet, sans root. Le démon se réveille une fois par minute et prend environ 4 ms de processeur à chaque fois. Ci-dessus : les 746 processus qui ont tourné sur batterie sur mon portable, du plus gourmand au moins gourmand.
+
+<br>
+
+**Jeux et web** &nbsp; [soiree](https://github.com/glime32/soiree), jeux d'ambiance pour une salle pleine de téléphones ([jouer](https://glime32.github.io/soiree/)) · [coc-alarmes](https://github.com/glime32/coc-alarmes), fins d'améliorations changées en alarmes · [mc-recup-inventaire](https://github.com/glime32/mc-recup-inventaire), l'inventaire d'un joueur repris dans une sauvegarde de serveur
+
+**Algorithmes et simulations** &nbsp; [pendule-chaos](https://github.com/glime32/pendule-chaos), un double pendule par pixel · [qr-a-la-main](https://github.com/glime32/qr-a-la-main), des QR codes avec Reed-Solomon fait main · [lutece](https://github.com/glime32/lutece), un langage aux mots-clés français, compilé en x86-64 · [pavages-dlx](https://github.com/glime32/pavages-dlx), les liens dansants de Knuth · [bombe-enigma](https://github.com/glime32/bombe-enigma), la bombe de Turing · [spectrogramme-secret](https://github.com/glime32/spectrogramme-secret), des images cachées dans le son · [circuit-spice](https://github.com/glime32/circuit-spice) · [lambda-tromp](https://github.com/glime32/lambda-tromp) · [sql-de-la-vie](https://github.com/glime32/sql-de-la-vie) · [reaction-diffusion](https://github.com/glime32/reaction-diffusion)
+
+**Bureau Linux** &nbsp; [kde-econome](https://github.com/glime32/kde-econome), la batterie ménagée sous KDE Plasma · [palm-guard](https://github.com/glime32/palm-guard), rejet de paume pour écran tactile sous Wayland · [kde-tablette-outils](https://github.com/glime32/kde-tablette-outils), mode tablette pour un 2-en-1 · [claude-launcher-kde](https://github.com/glime32/claude-launcher-kde) · [claude-usage-plasma](https://github.com/glime32/claude-usage-plasma)
+
+**Navigateur** &nbsp; [nouvel-onglet-cours](https://github.com/glime32/nouvel-onglet-cours), un nouvel onglet avec chaque cours Moodle · [pdf-moodle-restore](https://github.com/glime32/pdf-moodle-restore) · [stylus-magique](https://github.com/glime32/stylus-magique), un seul thème sombre pour 278 sites
+
+<br>
+
+<sub>[portfolio](https://glime32.github.io/portfolio/) · Discord glime32</sub>
