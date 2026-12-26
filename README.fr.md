@@ -106,13 +106,10 @@ Montre ce qui vide la batterie d'un portable Linux, appli par appli et onglet pa
 <a href="https://github.com/glime32/dictee"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-dictee-fr-dark.svg"><img src="assets/p-dictee-fr-light.svg" alt="dictee: tu parles, le texte se colle" width="276"></picture></a>
 <a href="https://github.com/glime32/rnote-marge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-rnote-marge-fr-dark.svg"><img src="assets/p-rnote-marge-fr-light.svg" alt="rnote-marge: Rnote avec marge et loupe" width="276"></picture></a>
 <a href="https://github.com/glime32/amberol-petit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-amberol-petit-fr-dark.svg"><img src="assets/p-amberol-petit-fr-light.svg" alt="amberol-petit: le lecteur Amberol en petit" width="276"></picture></a>
-<a href="https://github.com/glime32/tri-clips"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-tri-clips-fr-dark.svg"><img src="assets/p-tri-clips-fr-light.svg" alt="tri-clips: clips de jeu triés à une touche" width="276"></picture></a></p>
-
-### Claude Code et longs calculs
-
-<p><a href="https://github.com/glime32/claude-launcher-kde"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-claude-launcher-kde-fr-dark.svg"><img src="assets/p-claude-launcher-kde-fr-light.svg" alt="claude-launcher-kde: les conversations dans KDE" width="276"></picture></a>
+<a href="https://github.com/glime32/tri-clips"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-tri-clips-fr-dark.svg"><img src="assets/p-tri-clips-fr-light.svg" alt="tri-clips: clips de jeu triés à une touche" width="276"></picture></a>
+<a href="https://github.com/glime32/claude-launcher-kde"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-claude-launcher-kde-fr-dark.svg"><img src="assets/p-claude-launcher-kde-fr-light.svg" alt="claude-launcher-kde: les conversations dans KDE" width="276"></picture></a>
 <a href="https://github.com/glime32/claude-usage-plasma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-claude-usage-plasma-fr-dark.svg"><img src="assets/p-claude-usage-plasma-fr-light.svg" alt="claude-usage-plasma: les limites dans la barre KDE" width="276"></picture></a>
-<a href="https://github.com/glime32/dodo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-dodo-fr-dark.svg"><img src="assets/p-dodo-fr-light.svg" alt="dodo: éteint le PC quand Claude finit" width="276"></picture></a>
+<a href="https://github.com/glime32/dodo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-dodo-fr-dark.svg"><img src="assets/p-dodo-fr-light.svg" alt="dodo: éteint le PC quand tout est fini" width="276"></picture></a>
 <a href="https://github.com/glime32/calculs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-calculs-fr-dark.svg"><img src="assets/p-calculs-fr-light.svg" alt="calculs: une file de calculs à distance" width="276"></picture></a>
 <a href="https://github.com/glime32/journaux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-journaux-fr-dark.svg"><img src="assets/p-journaux-fr-light.svg" alt="journaux: un bug face à un moment normal" width="276"></picture></a></p>
 

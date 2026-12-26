@@ -106,13 +106,10 @@ Shows what drains a Linux laptop, per app and per browser tab, without root. The
 <a href="https://github.com/glime32/dictee"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-dictee-dark.svg"><img src="assets/p-dictee-light.svg" alt="dictee: speak, and the text is pasted" width="276"></picture></a>
 <a href="https://github.com/glime32/rnote-marge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-rnote-marge-dark.svg"><img src="assets/p-rnote-marge-light.svg" alt="rnote-marge: Rnote with margins and a loupe" width="276"></picture></a>
 <a href="https://github.com/glime32/amberol-petit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-amberol-petit-dark.svg"><img src="assets/p-amberol-petit-light.svg" alt="amberol-petit: a smaller Amberol music player" width="276"></picture></a>
-<a href="https://github.com/glime32/tri-clips"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-tri-clips-dark.svg"><img src="assets/p-tri-clips-light.svg" alt="tri-clips: sorts game clips, one key each" width="276"></picture></a></p>
-
-### Claude Code and long jobs
-
-<p><a href="https://github.com/glime32/claude-launcher-kde"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-claude-launcher-kde-dark.svg"><img src="assets/p-claude-launcher-kde-light.svg" alt="claude-launcher-kde: conversations in the launcher" width="276"></picture></a>
+<a href="https://github.com/glime32/tri-clips"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-tri-clips-dark.svg"><img src="assets/p-tri-clips-light.svg" alt="tri-clips: sorts game clips, one key each" width="276"></picture></a>
+<a href="https://github.com/glime32/claude-launcher-kde"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-claude-launcher-kde-dark.svg"><img src="assets/p-claude-launcher-kde-light.svg" alt="claude-launcher-kde: conversations in the launcher" width="276"></picture></a>
 <a href="https://github.com/glime32/claude-usage-plasma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-claude-usage-plasma-dark.svg"><img src="assets/p-claude-usage-plasma-light.svg" alt="claude-usage-plasma: usage limits in the Plasma panel" width="276"></picture></a>
-<a href="https://github.com/glime32/dodo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-dodo-dark.svg"><img src="assets/p-dodo-light.svg" alt="dodo: PC off when Claude Code is done" width="276"></picture></a>
+<a href="https://github.com/glime32/dodo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-dodo-dark.svg"><img src="assets/p-dodo-light.svg" alt="dodo: PC off when a long job is done" width="276"></picture></a>
 <a href="https://github.com/glime32/calculs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-calculs-dark.svg"><img src="assets/p-calculs-light.svg" alt="calculs: a queue for jobs on another PC" width="276"></picture></a>
 <a href="https://github.com/glime32/journaux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-journaux-dark.svg"><img src="assets/p-journaux-light.svg" alt="journaux: a bug compared with a normal run" width="276"></picture></a></p>
 
