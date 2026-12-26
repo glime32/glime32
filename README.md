@@ -2,9 +2,12 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="glime32" width="100%"></picture>
 
+<p><a href="https://glime32.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/porte-portfolio-dark.svg"><img src="assets/porte-portfolio-light.svg" alt="Portfolio" width="420"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/porte-discord-dark.svg"><img src="assets/porte-discord-light.svg" alt="Discord: glime32" width="420"></picture></p>
+
 I write Minecraft plugins, Linux tools, and from-scratch versions of programs I want to understand, like gzip, a SAT solver or a compiler. Mostly Rust, C, Java and Python.
 
-I take commissions for Paper plugins: [portfolio](https://glime32.github.io/portfolio/).
+I take commissions for Paper plugins: prices and a quote form are on my [portfolio](https://glime32.github.io/portfolio/), or write to `glime32` on Discord.
 
 <br>
 
@@ -56,16 +59,68 @@ Shows what drains a Linux laptop, per app and per browser tab, without root. The
 
 <br>
 
-**Games and the web** &nbsp; [soiree](https://github.com/glime32/soiree), party games for a room full of phones ([play](https://glime32.github.io/soiree/)) · [coc-alarmes](https://github.com/glime32/coc-alarmes), upgrade timers turned into phone alarms · [mc-recup-inventaire](https://github.com/glime32/mc-recup-inventaire), a player's inventory back from a server backup
+### Games and the web
 
-**More Paper plugins** &nbsp; [vigie](https://github.com/glime32/vigie), when new players leave your server, and why · [bolide](https://github.com/glime32/bolide), a meteorite with a core to mine and a crater that heals · [podium](https://github.com/glime32/podium), statues of the three best players of the week · [regain](https://github.com/glime32/regain), land players only flew over grows back
+<p><a href="https://github.com/glime32/soiree"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-soiree-dark.svg"><img src="assets/p-soiree-light.svg" alt="soiree: party games, one phone each" width="276"></picture></a>
+<a href="https://github.com/glime32/blindtest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-blindtest-dark.svg"><img src="assets/p-blindtest-light.svg" alt="blindtest: music quiz with phones and a TV" width="276"></picture></a>
+<a href="https://github.com/glime32/jukebox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-jukebox-dark.svg"><img src="assets/p-jukebox-light.svg" alt="jukebox: everyone adds songs to the TV" width="276"></picture></a>
+<a href="https://github.com/glime32/coc-alarmes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-coc-alarmes-dark.svg"><img src="assets/p-coc-alarmes-light.svg" alt="coc-alarmes: upgrade timers as phone alarms" width="276"></picture></a>
+<a href="https://github.com/glime32/mc-recup-inventaire"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-mc-recup-inventaire-dark.svg"><img src="assets/p-mc-recup-inventaire-light.svg" alt="mc-recup-inventaire: a lost inventory, from a backup" width="276"></picture></a>
+<a href="https://glime32.github.io/soiree/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/jouer-dark.svg"><img src="assets/jouer-light.svg" alt="play soiree: opens in your browser" width="276"></picture></a></p>
 
-**Algorithms and simulations** &nbsp; [pendule-chaos](https://github.com/glime32/pendule-chaos), one double pendulum per pixel · [qr-a-la-main](https://github.com/glime32/qr-a-la-main), QR codes with Reed-Solomon by hand · [lutece](https://github.com/glime32/lutece), a language with French keywords, compiled to x86-64 · [pavages-dlx](https://github.com/glime32/pavages-dlx), Knuth's dancing links · [bombe-enigma](https://github.com/glime32/bombe-enigma), Turing's bombe · [spectrogramme-secret](https://github.com/glime32/spectrogramme-secret), pictures hidden in sound · [circuit-spice](https://github.com/glime32/circuit-spice) · [lambda-tromp](https://github.com/glime32/lambda-tromp) · [sql-de-la-vie](https://github.com/glime32/sql-de-la-vie) · [reaction-diffusion](https://github.com/glime32/reaction-diffusion)
+### More Paper plugins
 
-**Linux desktop** &nbsp; [kde-econome](https://github.com/glime32/kde-econome), battery care for KDE Plasma · [palm-guard](https://github.com/glime32/palm-guard), palm rejection for touchscreens on Wayland · [kde-tablette-outils](https://github.com/glime32/kde-tablette-outils), tablet mode for a 2-in-1 · [executer-kde](https://github.com/glime32/executer-kde), a Run box on Meta+R · [minuteurs-kde](https://github.com/glime32/minuteurs-kde), named timers · [cloche-notifs](https://github.com/glime32/cloche-notifs), a notification history kept on disk · [casque-sony-kde](https://github.com/glime32/casque-sony-kde), pause and noise mode for Sony headphones · [webcam-kde](https://github.com/glime32/webcam-kde), a switch for the webcam · [luminosite-vive](https://github.com/glime32/luminosite-vive), faster brightness keys · [capot-son](https://github.com/glime32/capot-son), mutes the sound when the lid closes · [amberol-petit](https://github.com/glime32/amberol-petit), a smaller Amberol window · [dodo](https://github.com/glime32/dodo), shuts down when Claude Code is done · [claude-launcher-kde](https://github.com/glime32/claude-launcher-kde) · [claude-usage-plasma](https://github.com/glime32/claude-usage-plasma) · [dictee](https://github.com/glime32/dictee), dictated text pasted where you type · [tri-clips](https://github.com/glime32/tri-clips), game clips sorted one key at a time · [calculs](https://github.com/glime32/calculs), a queue for long jobs on a desktop PC · [journaux](https://github.com/glime32/journaux), a buggy moment compared with a normal one · [rnote-marge](https://github.com/glime32/rnote-marge), my version of Rnote, with a margin and a magnifier
+<p><a href="https://github.com/glime32/vigie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-vigie-dark.svg"><img src="assets/p-vigie-light.svg" alt="vigie: when new players leave, and why" width="276"></picture></a>
+<a href="https://github.com/glime32/bolide"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-bolide-dark.svg"><img src="assets/p-bolide-light.svg" alt="bolide: a meteorite, a crater that heals" width="276"></picture></a>
+<a href="https://github.com/glime32/podium"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-podium-dark.svg"><img src="assets/p-podium-light.svg" alt="podium: statues of the week's top three" width="276"></picture></a>
+<a href="https://github.com/glime32/regain"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-regain-dark.svg"><img src="assets/p-regain-light.svg" alt="regain: land nobody built on grows back" width="276"></picture></a></p>
 
-**Browser** &nbsp; [nouvel-onglet-cours](https://github.com/glime32/nouvel-onglet-cours), a new-tab page with every Moodle course · [pdf-moodle-restore](https://github.com/glime32/pdf-moodle-restore) · [stylus-magique](https://github.com/glime32/stylus-magique), one dark theme for 278 sites · [fermer-pubs](https://github.com/glime32/fermer-pubs), closes the tabs left by blocked pop-ups · [soundcloud-titanium](https://github.com/glime32/soundcloud-titanium), real shuffle for SoundCloud on Android · [helium-maison](https://github.com/glime32/helium-maison), my changes to the Helium browser
+### Algorithms and simulations
 
-<br>
+<p><a href="https://github.com/glime32/pendule-chaos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-pendule-chaos-dark.svg"><img src="assets/p-pendule-chaos-light.svg" alt="pendule-chaos: one double pendulum per pixel" width="276"></picture></a>
+<a href="https://github.com/glime32/qr-a-la-main"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-qr-a-la-main-dark.svg"><img src="assets/p-qr-a-la-main-light.svg" alt="qr-a-la-main: QR codes, Reed-Solomon by hand" width="276"></picture></a>
+<a href="https://github.com/glime32/lutece"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-lutece-dark.svg"><img src="assets/p-lutece-light.svg" alt="lutece: a compiler with French keywords" width="276"></picture></a>
+<a href="https://github.com/glime32/pavages-dlx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-pavages-dlx-dark.svg"><img src="assets/p-pavages-dlx-light.svg" alt="pavages-dlx: tilings with dancing links" width="276"></picture></a>
+<a href="https://github.com/glime32/bombe-enigma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-bombe-enigma-dark.svg"><img src="assets/p-bombe-enigma-light.svg" alt="bombe-enigma: Turing's bombe against Enigma" width="276"></picture></a>
+<a href="https://github.com/glime32/spectrogramme-secret"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-spectrogramme-secret-dark.svg"><img src="assets/p-spectrogramme-secret-light.svg" alt="spectrogramme-secret: pictures hidden in sound" width="276"></picture></a>
+<a href="https://github.com/glime32/circuit-spice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-circuit-spice-dark.svg"><img src="assets/p-circuit-spice-light.svg" alt="circuit-spice: a circuit simulator in Python" width="276"></picture></a>
+<a href="https://github.com/glime32/lambda-tromp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-lambda-tromp-dark.svg"><img src="assets/p-lambda-tromp-light.svg" alt="lambda-tromp: lambda calculus as diagrams" width="276"></picture></a>
+<a href="https://github.com/glime32/sql-de-la-vie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-sql-de-la-vie-dark.svg"><img src="assets/p-sql-de-la-vie-light.svg" alt="sql-de-la-vie: the Game of Life, all in SQL" width="276"></picture></a>
+<a href="https://github.com/glime32/reaction-diffusion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-reaction-diffusion-dark.svg"><img src="assets/p-reaction-diffusion-light.svg" alt="reaction-diffusion: Gray-Scott in the terminal" width="276"></picture></a></p>
 
-<sub>[portfolio](https://glime32.github.io/portfolio/) · Discord glime32</sub>
+### Linux laptop
+
+<p><a href="https://github.com/glime32/kde-econome"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-kde-econome-dark.svg"><img src="assets/p-kde-econome-light.svg" alt="kde-econome: battery care for KDE Plasma" width="276"></picture></a>
+<a href="https://github.com/glime32/palm-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-palm-guard-dark.svg"><img src="assets/p-palm-guard-light.svg" alt="palm-guard: palm rejection for touchscreens" width="276"></picture></a>
+<a href="https://github.com/glime32/kde-tablette-outils"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-kde-tablette-outils-dark.svg"><img src="assets/p-kde-tablette-outils-light.svg" alt="kde-tablette-outils: tablet mode for a 2-in-1" width="276"></picture></a>
+<a href="https://github.com/glime32/luminosite-vive"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-luminosite-vive-dark.svg"><img src="assets/p-luminosite-vive-light.svg" alt="luminosite-vive: brightness keys without the lag" width="276"></picture></a>
+<a href="https://github.com/glime32/capot-son"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-capot-son-dark.svg"><img src="assets/p-capot-son-light.svg" alt="capot-son: closing the lid mutes the sound" width="276"></picture></a>
+<a href="https://github.com/glime32/webcam-kde"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-webcam-kde-dark.svg"><img src="assets/p-webcam-kde-light.svg" alt="webcam-kde: a switch for the webcam" width="276"></picture></a>
+<a href="https://github.com/glime32/casque-sony-kde"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-casque-sony-kde-dark.svg"><img src="assets/p-casque-sony-kde-light.svg" alt="casque-sony-kde: controls for Sony headphones" width="276"></picture></a></p>
+
+### Linux desktop
+
+<p><a href="https://github.com/glime32/executer-kde"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-executer-kde-dark.svg"><img src="assets/p-executer-kde-light.svg" alt="executer-kde: a Run box on Meta+R" width="276"></picture></a>
+<a href="https://github.com/glime32/minuteurs-kde"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-minuteurs-kde-dark.svg"><img src="assets/p-minuteurs-kde-light.svg" alt="minuteurs-kde: several named timers at once" width="276"></picture></a>
+<a href="https://github.com/glime32/cloche-notifs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-cloche-notifs-dark.svg"><img src="assets/p-cloche-notifs-light.svg" alt="cloche-notifs: notification history, on disk" width="276"></picture></a>
+<a href="https://github.com/glime32/dictee"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-dictee-dark.svg"><img src="assets/p-dictee-light.svg" alt="dictee: speak, and the text is pasted" width="276"></picture></a>
+<a href="https://github.com/glime32/rnote-marge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-rnote-marge-dark.svg"><img src="assets/p-rnote-marge-light.svg" alt="rnote-marge: Rnote with margins and a loupe" width="276"></picture></a>
+<a href="https://github.com/glime32/amberol-petit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-amberol-petit-dark.svg"><img src="assets/p-amberol-petit-light.svg" alt="amberol-petit: a smaller Amberol music player" width="276"></picture></a>
+<a href="https://github.com/glime32/tri-clips"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-tri-clips-dark.svg"><img src="assets/p-tri-clips-light.svg" alt="tri-clips: sorts game clips, one key each" width="276"></picture></a></p>
+
+### Claude Code and long jobs
+
+<p><a href="https://github.com/glime32/claude-launcher-kde"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-claude-launcher-kde-dark.svg"><img src="assets/p-claude-launcher-kde-light.svg" alt="claude-launcher-kde: conversations in the launcher" width="276"></picture></a>
+<a href="https://github.com/glime32/claude-usage-plasma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-claude-usage-plasma-dark.svg"><img src="assets/p-claude-usage-plasma-light.svg" alt="claude-usage-plasma: usage limits in the Plasma panel" width="276"></picture></a>
+<a href="https://github.com/glime32/dodo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-dodo-dark.svg"><img src="assets/p-dodo-light.svg" alt="dodo: PC off when Claude Code is done" width="276"></picture></a>
+<a href="https://github.com/glime32/calculs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-calculs-dark.svg"><img src="assets/p-calculs-light.svg" alt="calculs: a queue for jobs on another PC" width="276"></picture></a>
+<a href="https://github.com/glime32/journaux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-journaux-dark.svg"><img src="assets/p-journaux-light.svg" alt="journaux: a bug compared with a normal run" width="276"></picture></a></p>
+
+### Browser
+
+<p><a href="https://github.com/glime32/nouvel-onglet-cours"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-nouvel-onglet-cours-dark.svg"><img src="assets/p-nouvel-onglet-cours-light.svg" alt="nouvel-onglet-cours: every Moodle course in a new tab" width="276"></picture></a>
+<a href="https://github.com/glime32/pdf-moodle-restore"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-pdf-moodle-restore-dark.svg"><img src="assets/p-pdf-moodle-restore-light.svg" alt="pdf-moodle-restore: Moodle PDFs back after a restart" width="276"></picture></a>
+<a href="https://github.com/glime32/stylus-magique"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-stylus-magique-dark.svg"><img src="assets/p-stylus-magique-light.svg" alt="stylus-magique: one dark theme for 278 sites" width="276"></picture></a>
+<a href="https://github.com/glime32/fermer-pubs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-fermer-pubs-dark.svg"><img src="assets/p-fermer-pubs-light.svg" alt="fermer-pubs: closes tabs left by pop-up ads" width="276"></picture></a>
+<a href="https://github.com/glime32/soundcloud-titanium"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-soundcloud-titanium-dark.svg"><img src="assets/p-soundcloud-titanium-light.svg" alt="soundcloud-titanium: real shuffle for SoundCloud" width="276"></picture></a>
+<a href="https://github.com/glime32/helium-maison"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-helium-maison-dark.svg"><img src="assets/p-helium-maison-light.svg" alt="helium-maison: my changes to the Helium browser" width="276"></picture></a></p>
